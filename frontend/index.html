@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>LinkedIn Clone - Mini</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width:800px; margin:20px auto; padding:10px; }
+    header { display:flex; justify-content:space-between; align-items:center; }
+    textarea{width:100%;height:80px;}
+    input, button, textarea { padding:8px; margin:6px 0; }
+    .post{border:1px solid #ddd;padding:10px;margin:10px 0;border-radius:6px;}
+    .topbar{display:flex;gap:10px;align-items:center;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mini LinkedIn</h1>
+    <div id="user-info"></div>
+  </header>
+
+  <div id="auth-area">
+    <h3 id="auth-title">Login</h3>
+    <input id="name" placeholder="Name (for register)" style="display:none;"/>
+    <input id="email" placeholder="Email"/>
+    <input id="password" placeholder="Password" type="password"/>
+    <div>
+      <button id="auth-btn">Login</button>
+      <button id="toggle-btn">Switch to Register</button>
+    </div>
+  </div>
+
+  <div id="app-area" style="display:none;">
+    <div class="topbar">
+      <div>Welcome, <span id="username"></span></div>
+      <button id="logout">Logout</button>
+    </div>
+    <h3>Create Post</h3>
+    <textarea id="post-text" placeholder="Write something..."></textarea><br/>
+    <button id="post-btn">Post</button>
+
+    <h3>Feed</h3>
+    <div id="posts"></div>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>
